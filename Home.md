@@ -2,7 +2,7 @@ Welcome to the MSA wiki!
 
 ## 1. MSA
 ### [1.1 MSA 개요](https://github.com/pamiers/MSA/wiki/1.1-%EA%B0%9C%EC%9A%94)
-### 1.2 특징
+### [1.2 특징](https://github.com/pamiers/MSA/wiki/1.2-%ED%8A%B9%EC%A7%95)
 ### 1.3 아키텍처
 ### 1.4 동향
 ## 2. 구성 기술요소 
